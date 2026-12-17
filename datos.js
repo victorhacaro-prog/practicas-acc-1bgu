@@ -51,7 +51,7 @@ const PRACTICA = {
       imagen: "assets/img/portada-2.jpg",
       alt: "Estudiantes de la Unidad de Educación a Distancia y en Línea frente al edificio UED",
       titulo: "Planificaciones microcurriculares",
-      texto: "Tres planificaciones de Matemática para Primero de BGU en las Unidad Educativa Utuana, organizadas según los tres momentos de la clase ACC: Anticipación, Construcción y Consolidación.",
+      texto: "Tres planificaciones de Informática Educativa para sexto grado de EGB en las Escuelas Municipales de Loja, organizadas según los tres momentos de la clase ACC: Anticipación, Construcción y Consolidación.",
       boton: "Leer más",
       destino: "#planificaciones"
     },
@@ -70,16 +70,16 @@ const PRACTICA = {
     ["Director UEDL – UNL", "Dr. Milton Mejía Balcázar"],
     ["Encargado de la gestión académica", "Mgtr. Luis Alberto Chicaiza González"],
     ["Docente tutor académico de prácticas", "Mgtr. Diego Fernando Ortiz Cango"],
-    ["Estudiante", "Víctor Hugo Acaro Rodríguez"],
+    ["Estudiante", "NOMBRES Y APELLIDOS DEL ESTUDIANTE"],
     ["Ciclo", "5"],
     ["Paralelo", "A"]
   ],
 
   institucion: {
-    nombre: "Unidad Educativa Utuana",
-    asignatura: "Matemática",
-    grado: "Primero de BGU (Nivel Bachillerato) · Paralelo «A»",
-    unidad: "Unidad didáctica 2 (Bloque 3: Polinomios) · Polinomios",
+    nombre: "Escuelas Municipales de Loja",
+    asignatura: "Informática Educativa",
+    grado: "Sexto grado de EGB (Subnivel Medio) · Paralelo «A»",
+    unidad: "Unidad didáctica 2 (Bloque 3: Ofimática) · Utilizando Office: Word",
     anio: "Año lectivo 2026 – 2027"
   },
 
@@ -92,9 +92,9 @@ const PRACTICA = {
   planificaciones: [
     {
       numero: 1,
-      titulo: "Funciones con polinomios",
+      titulo: "Conozco Word y doy formato a mis textos",
       duracion: "Semana 1 · 2 horas pedagógicas",
-      destrezas: "IE.3.3.1. Ejercicios con polinomios.",
+      destrezas: "IE.3.3.1. Reconocer los elementos de la interfaz de Word. IE.3.3.2. Aplicar formato al texto (tamaño, tipo, color).",
       momentos: {
         anticipacion: {
           recursos: [
