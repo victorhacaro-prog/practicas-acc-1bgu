@@ -26,7 +26,7 @@ const PRACTICA = {
   // lleva su propia "actividad". Si el momento tiene una sola actividad, puede ir arriba.
   ciclo: "ACC",
 
-  carrera: "Carrera de Pedagogía de las Ciencias Experimentales Informática",
+  carrera: "Pedagogía de las Ciencias Experimentales Informática",
   universidad: "Universidad Nacional de Loja",
   titulo: "Prácticas preprofesionales",
 
@@ -70,16 +70,16 @@ const PRACTICA = {
     ["Director UEDL – UNL", "Dr. Milton Mejía Balcázar"],
     ["Encargado de la gestión académica", "Mgtr. Luis Alberto Chicaiza González"],
     ["Docente tutor académico de prácticas", "Mgtr. Diego Fernando Ortiz Cango"],
-    ["Estudiante", "NOMBRES Y APELLIDOS DEL ESTUDIANTE"],
+    ["Estudiante", "Víctor Hugo Acaro Rodríguez"],
     ["Ciclo", "5"],
     ["Paralelo", "A"]
   ],
 
   institucion: {
-    nombre: "Escuelas Municipales de Loja",
-    asignatura: "Informática Educativa",
-    grado: "Sexto grado de EGB (Subnivel Medio) · Paralelo «A»",
-    unidad: "Unidad didáctica 2 (Bloque 3: Ofimática) · Utilizando Office: Word",
+    nombre: "Unidad Educativa Utuana",
+    asignatura: "Matemática",
+    grado: "Primero de BGU (Nivel Bachillerato) · Paralelo «A»",
+    unidad: "Unidad didáctica 2 (Bloque 3: Polinomios) · Operaciones con polinomios",
     anio: "Año lectivo 2026 – 2027"
   },
 
